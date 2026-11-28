@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Chain Collapse">
+  <rect width="32" height="32" rx="8" fill="#07060d"/>
+  <circle cx="16" cy="15.2" r="8.4" fill="none" stroke="#ffc14d" stroke-width="3" stroke-linecap="round" stroke-dasharray="40 13" transform="rotate(-28 16 15.2)"/>
+  <polygon points="16,8.2 21.4,16 16,23.8 10.6,16" fill="#5ce1ff"/>
+  <polygon points="22.6,22.2 26.4,28.2 18.8,28.2" fill="#ff5d9a"/>
+</svg>

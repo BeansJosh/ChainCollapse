@@ -2,7 +2,7 @@
 
 Drop two-tone shards down a well. Four of one hue, touching by the edge, cave in. If the fall sets up another four, that is a chain, and chains pay more.
 
-The live game is at [chaincollapse.grok.me](https://chaincollapse.grok.me/).
+Play it at [beansjosh.github.io/ChainCollapse](https://beansjosh.github.io/ChainCollapse/).
 
 ![A run in progress, brick well, next shards on the left](docs/play.png)
 
@@ -30,7 +30,7 @@ Open `index.html`, or serve the folder:
 python3 -m http.server
 ```
 
-Progress is stored in the browser. Names you submit for the ranks board stay on this machine. The shared board on the live site is hosted with the game and is not part of this copy.
+Progress is stored in the browser. Names you submit for the ranks board stay on this machine.
 
 ## Layout
 
